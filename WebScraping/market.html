@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Danville Saturday Market: Vendors and Prices</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; color: #1f2933; }
+    h1, h2 { color: #2f6b3a; }
+    h2 { border-bottom: 2px solid #d6e6d2; padding-bottom: 2px; }
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #c9d6c5; padding: 4px 10px; text-align: left; }
+    th { background: #e8f1e5; }
+    .product-card, .ad-banner { display: inline-block; vertical-align: top; width: 205px; min-height: 120px;
+                                margin: 6px 8px 6px 0; padding: 2px 12px; border: 1px solid #c9d6c5; border-radius: 8px; }
+    .ad-banner { background: #fff6d6; border-style: dashed; }
+    .price { font-weight: bold; color: #2f6b3a; }
+  </style>
+</head>
+<body>
+  <!-- Practice page for DSC 270 Web Scraping Lab 1. Every vendor and price here is invented. -->
+  <h1>Danville Saturday Market</h1>
+  <p>Open Saturdays on Constitution Square. This page lists this week's vendors and a few featured products.</p>
+
+  <h2>Market Hours</h2>
+  <table id="hours">
+    <tr><th>Season</th><th>Months</th><th>Open</th><th>Close</th></tr>
+    <tr><td>Summer</td><td>May to September</td><td>8:00 AM</td><td>1:00 PM</td></tr>
+    <tr><td>Fall</td><td>October to November</td><td>9:00 AM</td><td>12:00 PM</td></tr>
+  </table>
+
+  <h2>This Week's Vendors</h2>
+  <table id="vendors">
+    <tr><th>Vendor</th><th>Category</th><th>Stall</th><th>Accepts SNAP</th></tr>
+    <tr><td>Boyle Creek Farm</td><td>Produce</td><td>A1</td><td>Yes</td></tr>
+    <tr><td>Hilltop Honey</td><td>Honey</td><td>A2</td><td>No</td></tr>
+    <tr><td>Knobs Bakehouse</td><td>Baked goods</td><td>B1</td><td>Yes</td></tr>
+    <tr><td>Perryville Pastures</td><td>Meat and eggs</td><td>B2</td><td>Yes</td></tr>
+    <tr><td>Herrington Lake Mushrooms</td><td>Produce</td><td>C1</td><td>No</td></tr>
+    <tr><td>Stanford Road Flowers</td><td>Flowers</td><td>C2</td><td>No</td></tr>
+  </table>
+
+  <h2>Market Rules</h2>
+  <ul id="rules">
+    <li>Dogs on a leash are welcome.</li>
+    <li>Vendors set up by 7:30 AM.</li>
+    <li>Please bring your own bags.</li>
+  </ul>
+
+  <h2>Featured Products</h2>
+  <div class="product-card">
+    <h3>Heirloom Tomatoes</h3>
+    <p>Price: <span class="price">$4.50</span> per pound</p>
+    <p>From: <span class="vendor">Boyle Creek Farm</span></p>
+  </div>
+  <div class="product-card">
+    <h3> Sourwood Honey, 12 oz </h3>
+    <p>Price: <span class="price">$11.00</span></p>
+    <p>From: <span class="vendor">Hilltop Honey</span></p>
+  </div>
+  <div class="product-card">
+    <h3>Sourdough Loaf</h3>
+    <p>Price: <span class="price">$7.00</span></p>
+    <p>From: <span class="vendor">Knobs Bakehouse</span></p>
+  </div>
+  <div class="product-card">
+    <h3>Pasture Eggs, dozen</h3>
+    <p>Price: <span class="price">$5.25</span></p>
+    <p>From: <span class="vendor">Perryville Pastures</span></p>
+  </div>
+  <div class="product-card">
+    <h3>Oyster Mushrooms</h3>
+    <p>Price: <span class="price">$9.00</span> per pound</p>
+    <p>From: <span class="vendor">Herrington Lake Mushrooms</span></p>
+  </div>
+  <div class="product-card">
+    <h3>Mixed Bouquet</h3>
+    <p>Price: <span class="price">$12.00</span></p>
+    <p>From: <span class="vendor">Stanford Road Flowers</span></p>
+  </div>
+  <div class="ad-banner">
+    <h3>Sponsored: Visit Downtown Danville</h3>
+  </div>
+
+  <h2>Learn More</h2>
+  <p>See the <a href="https://www.example.org/market/map">market map</a>,
+     the <a href="https://www.example.org/market/apply">vendor application</a>, and
+     <a href="/market/recipes">this week's recipes</a>.</p>
+</body>
+</html>
